@@ -1,7 +1,7 @@
 export const SITE_NAME = "ClearLedger";
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
-  "https://clearledger.pages.dev";
+  "https://clearledger-97r.pages.dev";
 export const CONTACT_EMAIL = "microapps.support+clearledger@gmail.com";
 
 export const EDITORIAL_IMAGES = {

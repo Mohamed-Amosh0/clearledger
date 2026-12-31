@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   },
   description:
     "Accurate personal finance and business calculators running locally in your browser. Calculate compound interest, loan amortization, freelance rates, profit margins, debt payoff, and salary breakdowns.",
+  verification: {
+    google: "gq0KFspTleGW3NvkqDC-rXWqINoLSUKkftCRynr_vdc",
+  },
 };
 
 export default function RootLayout({
