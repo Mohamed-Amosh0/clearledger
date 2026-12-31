@@ -1,29 +1,51 @@
+import { AdsterraIframeBanner, AdsterraNativeBanner } from "@/components/Ads";
+
 export function AdSlotTopBanner() {
   return (
-    <div className="hidden w-full max-w-4xl mx-auto my-4" aria-hidden="true">
-      {/* AD_SLOT_TOP_BANNER: Remove 'hidden' class and paste 728x90 / 320x50 responsive ad component here */}
-    </div>
+    <aside aria-label="Advertisement" className="w-full max-w-4xl mx-auto">
+      {/* Desktop 728x90 Leaderboard */}
+      <div className="hidden md:flex justify-center my-4">
+        <AdsterraIframeBanner
+          adKey="3953d9acad9f243455a15ddea49c09dc"
+          width={728}
+          height={90}
+          scriptSrc="https://bauval.org/22/3953d9acad9f243455a15ddea49c09dc"
+        />
+      </div>
+
+      {/* Mobile 320x50 Banner */}
+      <div className="flex md:hidden justify-center my-3">
+        <AdsterraIframeBanner
+          adKey="5eca2db47db534796a72c3aca73b0527"
+          width={320}
+          height={50}
+          scriptSrc="https://bauval.org/22/5eca2db47db534796a72c3aca73b0527"
+        />
+      </div>
+    </aside>
   );
 }
 
 export function AdSlotNativeBanner() {
   return (
-    <div
-      className="hidden min-h-[120px] w-full max-w-4xl mx-auto my-6"
-      aria-hidden="true"
-    >
-      {/* AD_SLOT_NATIVE_BANNER: Remove 'hidden' class and paste Native Banner script here */}
-    </div>
+    <aside aria-label="Advertisement" className="w-full max-w-4xl mx-auto my-6">
+      <AdsterraNativeBanner />
+    </aside>
   );
 }
 
 export function AdSlotDisplayRectangle() {
   return (
-    <div
-      className="hidden min-h-[250px] w-full max-w-3xl mx-auto my-8"
-      aria-hidden="true"
+    <aside
+      aria-label="Advertisement"
+      className="flex justify-center my-8 w-full max-w-3xl mx-auto"
     >
-      {/* AD_SLOT_DISPLAY_RECTANGLE: Remove 'hidden' class and paste 300x250 Banner script here */}
-    </div>
+      <AdsterraIframeBanner
+        adKey="a3cd94b84a11155a2b15e1d86d87a55f"
+        width={300}
+        height={250}
+        scriptSrc="https://bauval.org/22/a3cd94b84a11155a2b15e1d86d87a55f"
+      />
+    </aside>
   );
 }

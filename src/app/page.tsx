@@ -20,6 +20,11 @@ import {
 } from "@/lib/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
+import {
+  AdSlotDisplayRectangle,
+  AdSlotNativeBanner,
+  AdSlotTopBanner,
+} from "@/components/AdSlots";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "ClearLedger — Privacy-First Financial & Business Calculators",
@@ -115,6 +120,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="pt-4">
+        <AdSlotTopBanner />
+      </div>
+
       {/* Calculator Directory */}
       <section
         id="calculator-directory"
@@ -170,6 +179,8 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <AdSlotNativeBanner />
 
       {/* Editorial Guides & Planning Cards */}
       <section
@@ -279,6 +290,8 @@ export default function HomePage() {
           </article>
         </div>
       </section>
+
+      <AdSlotDisplayRectangle />
 
       {/* Privacy & Accuracy Strip */}
       <section className="rounded-lg border border-[#E5E7EB] bg-[#FFFFFF] p-6 sm:p-8">
